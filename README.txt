@@ -1,4 +1,4 @@
-머뭄홈타이 정적 사이트 배포 패키지 (https://meomum-hometai.netlify.app)
+머뭄홈타이 정적 사이트 배포 패키지 (https://meomum-thai.netlify.app)
 =====================================================
 
 포함 파일:

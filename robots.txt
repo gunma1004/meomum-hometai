@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://meomum-hometai.netlify.app/sitemap.xml
+Sitemap: https://meomum-thai.netlify.app/sitemap.xml
